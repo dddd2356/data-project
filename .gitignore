@@ -6,3 +6,4 @@ __pycache__/
 .coverage
 data/
 .ruff_cache/
+.DS_Store
